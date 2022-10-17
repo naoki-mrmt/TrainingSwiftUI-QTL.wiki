@@ -1,4 +1,4 @@
-## 暫定
+## 暫定対応 (Cocoa pods)
 - podでSwiftLintの追加
 - ビルド時のスクリプトを追加
 ```shell
