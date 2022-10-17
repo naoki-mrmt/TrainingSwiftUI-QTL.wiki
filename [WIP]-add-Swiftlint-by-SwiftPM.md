@@ -8,6 +8,8 @@ else
     echo "warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint"
 fi
 ```
+- この対応が必要かも
+  - [Xcode14（Version 14.0 beta）で作ったプロジェクトがpod initできない](https://qiita.com/MaskerDog/items/37b21946edc6acedc518)
 
 ---
 
