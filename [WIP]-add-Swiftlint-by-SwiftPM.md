@@ -1,3 +1,14 @@
+## 暫定
+- podでSwiftLintの追加
+- ビルド時のスクリプトを追加
+```shell
+if which "${PODS_ROOT}/SwiftLint/swiftlint" >/dev/null; then
+    ${PODS_ROOT}/SwiftLint/swiftlint
+else
+    echo "warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint"
+fi
+```
+
 ## Procedure
 
 
